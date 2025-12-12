@@ -1,0 +1,136 @@
+.header{
+    background-color: #ff751f;
+}
+
+.conteudo{
+    line-height: 1.4;
+    text-align: center;
+    font-family: Lobster;
+    font-size:33px;
+    color: white;
+    
+   
+}
+.imagemtopo{
+   display: block;
+   
+   margin-left: 11%;
+  
+}
+.nav{
+    background-color:#ffa36a;
+}
+.botao{
+     
+  padding: 20px 12px;
+  background-color:#e3d7b2;
+  color: #000000;
+  text-decoration: none;
+  border-radius: 7px;
+  font-family: cooper;
+ display: flex;
+ flex-direction: column;
+ margin-bottom: 17px;
+ box-shadow:inset 0 0 10px #ffc402;
+}
+.article{
+    background-color: #ffa36a;
+}
+.i-float{
+
+    margin: 10px 15px 10px 0;
+    border: 5px solid #e3d7b2;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #000000;
+}
+.rodape{
+    background-color: #292828;
+    text-align: right;
+    font-family: Lobster;
+    font-size: 20px;
+    color: white;
+    margin-top: 40px;
+    padding: 20px;
+}
+.box{
+    border: 2px solid #000000;
+    border-radius: 15px;
+    padding: 15px;
+    margin: 20px;
+    background-color: #f5d25f;
+    box-shadow: 0 0 10px #000000;
+}
+.ingredientes{
+    text-align: left;
+    margin-left: 25%;
+    margin-right: 25%;
+}
+.list{
+    text-align: left;
+    list-style-type: disc;
+    font-size: 40px;
+}
+h2{
+    text-align: center;
+    font-size: 50px;
+    font-family: Lobster;
+}
+.login{
+    align-items: center;
+    margin: 50px;
+    height: 100% ;
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    background-size: 50% auto;
+    background-color: #ffa36a;
+}
+.inputbox{
+    position: relative;
+}
+
+.inputuser{
+    background-color:none ;
+    border: none;
+    border-bottom: 1px solid #f5d25f;
+    outline: none;
+    font-size: 15px;
+    width: 100%;
+}
+.labelinput{
+    position:absolute ;
+    top:0px;
+    left: 0px;
+    pointer-events: none;
+    transition: .5s;
+}
+.inputuser:focus ~ .labelinput{
+    top: -20px;
+    font-size: 12px;
+
+}
+
+#data_nascimento{
+    border:none;
+    padding: 8px;
+    border-radius: 8px;
+    outline: none;
+    font-size:15px ;
+}
+
+#submit{
+    background-color: #ffa36a;
+    width: 100%;
+    border: none;
+    padding: 15px;
+    font-size: 15px;
+    cursor: pointer;
+    border-radius: 10px;
+    font-family: cooper;
+ }
+ .tabela{
+    width: 300px;
+    margin: 0 auto;
+    border: 1px solid #000000;
+ }
+ 
